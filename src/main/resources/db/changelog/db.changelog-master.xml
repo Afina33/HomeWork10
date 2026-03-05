@@ -9,5 +9,6 @@
     <include file="db/changelog/changes/002-create-products-table.xml"/>
     <include file="db/changelog/changes/003-insert-initial-data.xml"/>
     <include file="db/changelog/changes/004-add-product-sku.xml"/>
+    <include file="db/changelog/changes/005-add-product-image-url.xml"/>
 
 </databaseChangeLog>

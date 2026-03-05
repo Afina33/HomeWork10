@@ -45,4 +45,6 @@ public class Product {
             createdAt = LocalDateTime.now();
         }
     }
+    @Column(name = "image_url")
+    private String imageUrl;
 }
